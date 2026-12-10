@@ -72,7 +72,13 @@ correct common slips:
 
 ## Getting started
 
-You need **JDK 21 or newer**.
+You need **Java 21 or newer**.
+
+The quickest way to try it: download `tree-lab.jar` from the
+[latest release](https://github.com/AbdulrahmanAlkhawwam/DSA-2-project/releases/latest)
+and run `java -jar tree-lab.jar`.
+
+To build from source:
 
 ```bash
 make run      # build and start the app
@@ -133,3 +139,7 @@ A piece smaller than the space next to it is stretched to fill that space, just 
 real cut through a sheet would produce.
 
 Run `make screenshots` to regenerate the images above.
+
+## License
+
+[MIT](LICENSE) © 2026 Abdulrahman Alkhawwam
